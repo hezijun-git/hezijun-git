@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "jiyiji",
+    "name": "记一记",
     "slug": "jiyiji",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -24,6 +24,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
